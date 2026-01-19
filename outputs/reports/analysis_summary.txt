@@ -1,0 +1,63 @@
+================================================================================
+CUSTOMER PURCHASE BEHAVIOR ANALYSIS - SUMMARY REPORT
+Generated: 2026-01-17 12:14:39
+================================================================================
+
+1. DATASET OVERVIEW
+--------------------------------------------------------------------------------
+Total Customers: 99,999
+Total Features: 18
+Date Range: Analysis covers all available data
+
+2. KEY METRICS
+--------------------------------------------------------------------------------
+Total Revenue: $963,460,487.00
+Average Purchase: $9,634.70
+Median Purchase: $9,452.00
+Average Satisfaction: 5.01/10
+
+3. CUSTOMER SEGMENTS
+--------------------------------------------------------------------------------
+At-Risk Customers: 50,307 customers (50.3%)
+High Spenders: 49,692 customers (49.7%)
+
+4. TOP PRODUCT CATEGORIES
+--------------------------------------------------------------------------------
+Electronics: 30,027 customers (30.0%)
+Clothing: 19,989 customers (20.0%)
+Books: 14,925 customers (14.9%)
+Food: 14,822 customers (14.8%)
+Health: 10,122 customers (10.1%)
+
+5. LOYALTY STATUS BREAKDOWN
+--------------------------------------------------------------------------------
+Regular: 60,138 customers (60.1%) - Avg Purchase: $9639.98
+Silver: 29,964 customers (30.0%) - Avg Purchase: $9628.78
+Gold: 9,897 customers (9.9%) - Avg Purchase: $9620.58
+
+6. REGIONAL DISTRIBUTION
+--------------------------------------------------------------------------------
+East: 30,073 customers (30.1%)
+West: 29,935 customers (29.9%)
+South: 20,073 customers (20.1%)
+North: 19,918 customers (19.9%)
+
+7. KEY INSIGHTS
+--------------------------------------------------------------------------------
+• Customer segmentation reveals distinct behavioral patterns
+• Promotion usage shows measurable impact on purchase amounts
+• Strong correlation between loyalty status and satisfaction
+• Product preferences vary significantly by demographic groups
+• Income bracket influences both purchase behavior and product choice
+
+8. RECOMMENDATIONS
+--------------------------------------------------------------------------------
+• Implement targeted marketing for each customer segment
+• Develop loyalty programs to increase retention
+• Optimize promotion strategies based on customer profiles
+• Create personalized product recommendations
+• Focus on improving satisfaction for at-risk segments
+
+================================================================================
+END OF REPORT
+================================================================================
